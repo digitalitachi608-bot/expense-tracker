@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Expense Tracker</title>
+
+    <!-- Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body style="margin:0; font-family:Arial; background:#0f172a; color:white;">
+
+<div style="background:#1e293b; padding:15px; text-align:center; font-size:22px;">
+    💸 Expense Tracker Pro
+</div>
+
+<div style="padding:15px;">
+    <h2>Total Balance: ₹ <span id="balance">0</span></h2>
+</div>
+
+<!-- INPUT -->
+<div style="padding:15px;">
+    <input id="desc" placeholder="Description" style="padding:10px;">
+    <input id="amount" type="number" placeholder="Amount" style="padding:10px;">
+    
+    <!-- DATE -->
+    <input id="date" type="date" style="padding:10px;">
+
+    <select id="type" style="padding:10px;">
+        <option value="income">Income</option>
+        <option value="expense">Expense</option>
+    </select>
+
+    <button onclick="addTransaction()" style="padding:10px;">Add</button>
+</div>
+
+<!-- LIST -->
+<div id="list" style="padding:15px;"></div>
+
+<!-- MONTH SELECT -->
+<div style="padding:15px;">
+    <h3>📅 Monthly Report</h3>
+    <input type="month" id="month">
+    <button onclick="generateReport()">Generate</button>
+</div>
+
+<!-- REPORT RESULT -->
+<div id="report" style="padding:15px;"></div>
+
+<!-- CHART -->
+<canvas id="chart" style="max-width:500px; margin:20px;"></canvas>
+
+<script src="script.js"></script>
+
+</body>
+</html>
